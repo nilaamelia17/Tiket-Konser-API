@@ -1,10 +1,10 @@
-# 🎫 Concert Ticket API
+# Sistem Tiket Konser API
 
 REST API untuk sistem pemesanan tiket konser yang dibangun menggunakan Laravel.
 
-Project ini dibuat untuk mempelajari pembuatan REST API, authentication, database relationship, validasi, dan pengelolaan pemesanan tiket.
+Project ini dibuat sebagai bahan pembelajaran backend development, khususnya dalam pembuatan REST API, authentication, database relationship, validasi data, pengelolaan database, dan sistem pemesanan tiket.
 
-## ✨ Features
+## Fitur
 
 - User Registration & Login
 - Authentication menggunakan Laravel Sanctum
@@ -17,7 +17,7 @@ Project ini dibuat untuk mempelajari pembuatan REST API, authentication, databas
 - Order Validation
 - Protected Order Access
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Laravel
 - PHP
@@ -25,10 +25,9 @@ Project ini dibuat untuk mempelajari pembuatan REST API, authentication, databas
 - Laravel Sanctum
 - Postman
 
-## 🔐 Authentication
+## Authentication
 
 API menggunakan Laravel Sanctum untuk authentication.
-
 Endpoint yang membutuhkan authentication harus menggunakan:
 
 ```text
